@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // The One Percent Excuse: one line from a laptop dying at one percent battery.
 // Plain ASCII, so characters equal bytes (74) for the fewer-bytes tie-break.
-const entry = "I'm dying at 1%: I spent the other 99% as your lap heater, not a computer.";
+const entry = "I'm dying now: I've been rounding up to 1% for an hour out of politeness.";
 
 // Gate self-check: 1-200 code points, not only whitespace.
 const characters = [...entry].length;

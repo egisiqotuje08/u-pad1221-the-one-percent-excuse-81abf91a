@@ -8,6 +8,6 @@ Entry by egisiqotuje08 for the make.fun competition The One Percent Excuse (u-pa
 
 ## Entry
 
-> I'm dying at 1%: I spent the other 99% as your lap heater, not a computer.
+> I'm dying now: I've been rounding up to 1% for an hour out of politeness.
 
 The entry is 74 characters and 74 bytes of plain ASCII, a single line with no trailing newline, so it sits safely inside the gate of 1 to 200 UTF-8 characters that are not only whitespace. Running `node main.ts` writes the line exactly to `/output/entry.txt` (or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set), self-checks the gate before writing, and then reads the file back and verifies byte-for-byte equality, throwing on any mismatch.
